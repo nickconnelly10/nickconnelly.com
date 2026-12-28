@@ -1,4 +1,4 @@
-# Nicholas Connelly Personal website
+# Personal website
 
 A modern personal website built with Next.js 16, React 19, and Tailwind CSS.
 
